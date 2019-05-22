@@ -10,7 +10,9 @@
 | `last_name`       | string    | not null                  | 
 | `gender`          | string    | not null                  |  
 | `birthday`        | date      | not null                  | 
-| `mobile_number`   | date      |                           | 
+| `mobile_number`   | string    |                           | 
+| `profile_pic_id`  | integer   |                           |
+| `cover_pic_id`    | integer   |                           |  
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -51,8 +53,8 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `requester_id`          | integer   | not null, indexed              |
-| `acceptor_id`            | integer   | not null, indexed              |
+| `requester_id`       | integer   | not null, indexed              |
+| `acceptor_id`        | integer   | not null, indexed              |
 | `status`             | integer   | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
@@ -60,3 +62,29 @@
 + `requester_id` references `users`
 + `acceptor_id` references `users`
 + `status` default: PENDING others: REMOVED, ACCEPTED
+
+## `photos`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `author_id`          | integer   | not null, indexed              |
+| `album_id`           | integer   | not null, indexed              |
+| `img_url`            | string    | not null, indexed              |
+| `removed`            | boolean   | not null, default: false       |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `author_id` references `users`
++ `album_id` references `albums`
+
+## `albums`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `name`               | string    | not null                       |
+| `author_id`          | integer   | not null, indexed              |
+| `removed`            | integer   | not null, default: false       |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `author_id` references `users`
