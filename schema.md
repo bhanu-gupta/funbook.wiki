@@ -31,7 +31,6 @@
 
 + `author_id` references `users`
 + `user_id` references `users`
-+ index on `author_id`
   
 ## `comments`
 | column name       | data type | details                        |
@@ -47,4 +46,3 @@
 + `author_id` references `users`  
 + `parent_id` references `comments`
 + `post_id` references `posts`
-+ index on `[:post_id, :author_id], unique: true`
