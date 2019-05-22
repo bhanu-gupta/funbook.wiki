@@ -55,7 +55,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `requester_id`       | integer   | not null, indexed              |
 | `acceptor_id`        | integer   | not null, indexed              |
-| `status`             | integer   | not null                       |
+| `status`             | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -83,7 +83,7 @@
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string    | not null                       |
 | `author_id`          | integer   | not null, indexed              |
-| `removed`            | integer   | not null, default: false       |
+| `removed`            | boolean   | not null, default: false       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
