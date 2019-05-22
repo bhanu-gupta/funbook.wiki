@@ -46,3 +46,17 @@
 + `author_id` references `users`  
 + `parent_id` references `comments`
 + `post_id` references `posts`
+
+## `friends`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `requester_id`          | integer   | not null, indexed              |
+| `acceptor_id`            | integer   | not null, indexed              |
+| `status`             | integer   | not null                       |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ `requester_id` references `users`
++ `acceptor_id` references `users`
++ `status` default: PENDING others: REMOVED, ACCEPTED
