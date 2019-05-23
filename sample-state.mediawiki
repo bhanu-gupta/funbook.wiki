@@ -2,7 +2,7 @@
   entities: {
     users: {
       10: {
-        id: 16,
+        id: 10,
         username: "cookie_monster",
         email: "cookie_monster@gmail.com",
         phone: null,
@@ -45,7 +45,7 @@
         comments_ids: {30: {35, 54, 34: {80}}, 40: {45, 70}}
       },
       2: {
-         id: 1,
+        id: 2,
         body: "Must watch Game of Thrones",
         author_id: 13,
         timeline_user_id: 18,
@@ -54,6 +54,7 @@
     },
     comments: {
       12: {
+        id: 12,
         author_id: 2,
         post_id: 4,
         body: "Lovely picture",
@@ -61,11 +62,12 @@
         sub_comment_ids: [20, 40, 30] 
       },
       20: {
-        author_id: 2,
-        post_id: 4,
-        body: "Lovely picture",
-        parent_comment_id: 4,
-        sub_comment_ids: [20, 40, 30] 
+        id: 20,
+        author_id: 4,
+        post_id: 20,
+        body: "Awesome!",
+        parent_comment_id: 20,
+        sub_comment_ids: [84] 
       },
     }
   },
