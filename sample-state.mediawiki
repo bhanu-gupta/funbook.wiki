@@ -36,7 +36,7 @@
         body: "Travelling to Disneyland",
         authorId: 11,
         userId: 14,
-        commentIds: {30: {35, 54, 34: {80}}, 40: {45, 70}},
+        commentIds: [30, 35, 56],
         createdAt: 2008-11-09 15:45:21
       },
       2: {
@@ -44,7 +44,7 @@
         body: "Must watch Game of Thrones",
         authorId: 13,
         userId: 18,
-        commentIds: {},
+        commentIds: [],
         createdAt: 2008-11-09 15:45:21
       },
     },
