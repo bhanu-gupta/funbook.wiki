@@ -38,7 +38,7 @@
 | `id`              | integer   | not null, primary key          |
 | `author_id`       | integer   | not null, indexed, foreign key |
 | `post_id`         | integer   | not null, indexed, foreign key | 
-| `parent_id`       | integer   | not null, indexed, foreign key | 
+| `parent_id`       | integer   | default null                   | 
 | `body`            | text      | not null                       |            
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
@@ -51,22 +51,22 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `requester_id`       | integer   | not null, indexed              |
-| `receiver_id`        | integer   | not null, indexed              |
-| `status`             | string    | not null                       |
+| `requester_id`       | integer   | not null, indexed, foreign key |
+| `receiver_id`        | integer   | not null, indexed, foreign key |
+| `status`             | string    | not null, default: pending     |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `requester_id` references `users`
 + `receiver_id` references `users`
-+ `status` default: PENDING others: REMOVED, ACCEPTED
++ `status` default: pending, other: accepted
 
 ## `photos`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `author_id`          | integer   | not null, indexed              |
-| `album_id`           | integer   | not null, indexed              |
+| `author_id`          | integer   | not null, indexed, foreign key |
+| `album_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -78,7 +78,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string    | not null                       |
-| `author_id`          | integer   | not null, indexed              |
+| `author_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
