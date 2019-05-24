@@ -36,14 +36,16 @@
         body: "Travelling to Disneyland",
         authorId: 11,
         userId: 14,
-        commentIds: {30: {35, 54, 34: {80}}, 40: {45, 70}}
+        commentIds: {30: {35, 54, 34: {80}}, 40: {45, 70}},
+        createdAt: 2008-11-09 15:45:21
       },
       2: {
         id: 2,
         body: "Must watch Game of Thrones",
         authorId: 13,
         userId: 18,
-        commentIds: {}
+        commentIds: {},
+        createdAt: 2008-11-09 15:45:21
       },
     },
     comments: {
@@ -53,7 +55,8 @@
         postId: 4,
         body: "Lovely picture",
         parentCommentId: 4,
-        subCommentIds: [20, 40, 30] 
+        subCommentIds: [20, 40, 30],
+        createdAt: 2008-11-09 15:45:21
       },
       20: {
         id: 20,
@@ -61,7 +64,8 @@
         postId: 20,
         body: "Awesome!",
         parentCommentId: 20,
-        subCommentIds: [84] 
+        subCommentIds: [84],
+        createdAt: 2008-11-09 15:45:21
       },
     }
   },
