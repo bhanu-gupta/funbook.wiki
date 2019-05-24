@@ -5,9 +5,9 @@
 **API Endpoints**
 
 **users**
+* GET /api/users - returns the friends of the current user
 * GET /api/users/:user_id - returns a particular user's basic information
 * POST /api/users - sign up
-* DELETE /api/users - delete fb account
 
 **session**
 * POST /api/session - sign in
@@ -16,7 +16,6 @@
 **posts**
 * GET /api/posts - get the current user's posts which are to be shown for his news feed i.e his and his friend's posts
 * GET /api/users/:user_id/posts - get the posts of a particular user i.e friend's timeline posts 
-* GET /api/posts/:post_id - show the details of a particular post
 * POST /api/posts - create a new post
 * PATCH /api/posts/:post_id - update a post
 * DELETE /api/posts/:post_id - delete a post
@@ -29,7 +28,6 @@
 * DELETE /api/comments/:comment_id- delete a comment
 
 **friends**
-* GET /api/friends - get the current users accepted friends
 * POST /api/friends/:friend_id - create a new friend request
 * PATCH /api/friends/:friend_id - accept a friend request
 * DELETE /api/friends/:friend_id - delete/deny a friend request sent by another user
