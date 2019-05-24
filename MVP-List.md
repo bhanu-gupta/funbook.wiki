@@ -27,7 +27,7 @@
 **5. Comments/posting on each others’ walls (06/04/2019, 2 days)**
 * Users can only post on their own /friends timelines
 * Logged in users can edit the body of their own posts
-* Logged in users can edit the body 
+* Logged in users can edit their own posts on friend's wall
 
 **6. News Feed (06/05/2019, 1 day)**
 * Shows a list of friends posts with the most recent one on top
