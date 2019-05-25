@@ -10,6 +10,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 + `/`
   + `FeedIndex` if signed in
+     + `ProfileMenu`
+     + `Posts`
   + `SessionForm` if not signed in
 + `/:username`
   + `ProfileHeader`
