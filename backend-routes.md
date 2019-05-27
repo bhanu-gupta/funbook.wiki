@@ -15,7 +15,6 @@
 
 **posts**
 * GET /api/posts - get the current user's posts which are to be shown for his news feed i.e his and his friend's posts
-* GET /api/users/:user_id/posts - get the posts of a particular user i.e friend's timeline posts 
 * POST /api/posts - create a new post
 * PATCH /api/posts/:post_id - update a post
 * DELETE /api/posts/:post_id - delete a post
